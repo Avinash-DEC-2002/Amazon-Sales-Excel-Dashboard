@@ -1,2 +1,34 @@
-# Amazon-Sales-Excel-Dashboard
-Interactive Amazon Sales Dashboard built using Microsoft Excel. Includes data analysis, Pivot Tables, KPI creation, and sales performance visualizations across regions, products, and delivery statuses.
+# 📊 Amazon Sales & Delivery Performance Dashboard
+
+## 📌 Project Overview
+This project focuses on analyzing Amazon sales and delivery performance using Microsoft Excel. The dashboard provides insights into sales trends, regional performance, product categories, and delivery status.
+
+## 🛠️ Tools & Skills
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- KPI Analysis
+- Data Visualization
+- Excel Formulas
+
+## 📂 Workbook Structure
+- **Dashboard:** Interactive sales and delivery performance dashboard.
+- **KPI Creation:** Key Performance Indicator calculations.
+- **Pivot Table:** Sales analysis using Pivot Tables.
+- **AmazonSales:** Main sales dataset.
+- **ProductMaster:** Product information.
+- **RegionGoals:** Regional targets and information.
+- **CustomerMaster:** Customer information.
+
+## 🎯 Project Objectives
+- Analyze sales performance across different regions.
+- Understand product category performance.
+- Track monthly sales trends.
+- Analyze delivery status.
+- Present key business insights through an Excel dashboard.
+
+## 📁 Project File
+Amazon Sales Dashboard.xlsx
+
+## 👨‍💻 Author
+Avinash Maurya
