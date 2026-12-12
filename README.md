@@ -30,5 +30,16 @@ This project focuses on analyzing Amazon sales and delivery performance using Mi
 ## 📁 Project File
 Amazon Sales Dashboard.xlsx
 
+## 📸 Project Screenshots
+
+### 1. Amazon Sales Dataset
+![Amazon Sales](Amazon-Sales.png)
+
+### 2. KPI Creation
+![KPI Creation](KPI-Creation.png)
+
+### 3. Interactive Sales Dashboard
+![Dashboard](Dashboard.png)
+
 ## 👨‍💻 Author
 Avinash Maurya
