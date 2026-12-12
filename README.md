@@ -33,10 +33,10 @@ Amazon Sales Dashboard.xlsx
 ## 📸 Project Screenshots
 
 ### 1. Amazon Sales Dataset
-![Amazon Sales](Amazon-Sales.png)
+![Amazon Sales](Amazone%20Sales.png)
 
 ### 2. KPI Creation
-![KPI Creation](KPI-Creation.png)
+![KPI Creation](KPI.png)
 
 ### 3. Interactive Sales Dashboard
 ![Dashboard](Dashboard.png)
